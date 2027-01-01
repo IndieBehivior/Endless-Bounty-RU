@@ -6,7 +6,7 @@
 
 **[Скачать ZIP для Windows](https://github.com/IndieBehivior/Endless-Bounty-RU/releases/latest/download/Endless-Bounty-RU.zip)**
 
-[Руководство в Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3863988916) · [Все выпуски](https://github.com/IndieBehivior/Endless-Bounty-RU/releases) · [Ранняя сборка для ручной установки](https://github.com/IndieBehivior/Endless-Bounty-RU/archive/b9ffac774fc286e899e7037ab03d2c92dc31e1ea.zip)
+[Руководство в Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3863988916)
 
 ## Информация о проекте
 
